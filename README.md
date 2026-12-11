@@ -1,35 +1,23 @@
-# Cristóbal Soto (`@Cr1sDEV`)
+<p align="center">
+  <a href="https://cr1sdev.github.io/">
+    <img src="assets/hero-split.gif" alt="Cristóbal Soto (@Cr1sDEV) — Portafolio interactivo" width="100%" />
+  </a>
+</p>
 
-Desarrollador **Full-Stack, IA Aplicada, Móvil e IoT** en Chile.
+Desarrollo software de principio a fin: desde la experiencia visual de una app móvil hasta el backend, la base de datos y los sensores físicos que envían telemetría. Puedes ver la presentación completa y mi CV en **[cr1sdev.github.io](https://cr1sdev.github.io/)**.
 
-[![Portafolio Interactivo](https://img.shields.io/badge/Portafolio_y_CV-cr1sdev.github.io-1D4ED8?style=for-the-badge)](https://cr1sdev.github.io/)
+### En qué estoy trabajando
 
-👉 **[Abrir Portafolio Interactivo y CV](https://cr1sdev.github.io/)**
+- **[PlanifIA Seller](https://github.com/Cr1sDEV/PlanifIA_Seller)** y **[PlanifIA Estudio](https://github.com/Cr1sDEV/PlanifIA)** — Mi proyecto principal. Una app multiplataforma (**Android `v2.3.6` lista para Google Play Store**, Web y Escritorio) para transformar metas en hábitos y planes diarios con **Lumi**, respaldada por **Supabase** y un motor híbrido entre **Ollama** local (Qwen 3.8 27B) y **GPT-6 Luna** en la nube.
+- **[EcoRed](https://github.com/Cr1sDEV/ecored)** ([versión Docker](https://github.com/Cr1sDEV/ecored-docker)) — Monitoreo ambiental end-to-end: sensores de temperatura, humedad, gases (`MQ2`, `MQ135`, `MQ9`) y `UV` en **ESP32** vía **Heltec LoRa** hacia una API **FastAPI** con **MySQL** y panel web en español.
+- **[Gestor de Torneos](https://github.com/Cr1sDEV/Gestor-Torneos)** ([ver en vivo](https://cr1sdev.github.io/Gestor-Torneos/)) — Plataforma estática desplegada en GitHub Pages para administrar ocho disciplinas deportivas con roles de profesor y estudiante sobre **Firebase Authentication** y **Cloud Firestore**.
+- **[Prompter](https://github.com/Cr1sDEV/Prompter)** y **[Remotion Dirección Creativa](https://github.com/Cr1sDEV/Upgrade-remotion-skill)** — Herramientas y skills para flujos con agentes de IA enfocadas en calidad técnica, verificación de causa raíz y dirección audiovisual en Remotion.
+- **Sistemas de escritorio, APIs y arquitectura** — Gestión de incidencias en **[Ticket_Support](https://github.com/Cr1sDEV/Ticket_Support)**, catálogo relacional en **[gamevault](https://github.com/Cr1sDEV/gamevault)**, biblioteca full-stack en **[Biblioteca-Flet](https://github.com/Cr1sDEV/Biblioteca-Flet)** y diseño distribuido de alta disponibilidad en **[trabajo-](https://github.com/Cr1sDEV/trabajo-)**.
 
----
+<p align="center">
+  <a href="https://cr1sdev.github.io/#proyectos">
+    <img src="assets/systems-strip.gif" alt="Arquitectura y proyectos principales de Cr1sDEV" width="100%" />
+  </a>
+</p>
 
-## Proyecto estrella · PlanifIA
-
-- **[PlanifIA Seller](https://github.com/Cr1sDEV/PlanifIA_Seller)** — Aplicación multiplataforma (**Android `v2.3.6` lista para Google Play Store**, Web y Escritorio) de metas, hábitos y progreso con el asistente **Lumi**, **Supabase** e IA híbrida (**Ollama** local + **GPT-6 Luna** en la nube).
-- **[PlanifIA Estudio](https://github.com/Cr1sDEV/PlanifIA)** — Organizador académico en **Python / FastAPI / MySQL** con generación de planes 100 % local en GPU mediante **Qwen 3.8 27B** en Ollama.
-
----
-
-## Proyectos destacados
-
-| Proyecto | Área | Tecnologías principales | Enlace |
-| --- | --- | --- | --- |
-| **EcoRed** (+ [Docker](https://github.com/Cr1sDEV/ecored-docker)) | IoT & Telemetría | ESP32 · Heltec LoRa · FastAPI · MySQL | [Cr1sDEV/ecored](https://github.com/Cr1sDEV/ecored) |
-| **Gestor de Torneos** | Web Serverless | JavaScript · Firebase Auth · Firestore | [Repo](https://github.com/Cr1sDEV/Gestor-Torneos) · [Demo](https://cr1sdev.github.io/Gestor-Torneos/) |
-| **Prompter** | IA & Dev Tools | Prompt Engineering · Codex / Claude Code | [Cr1sDEV/Prompter](https://github.com/Cr1sDEV/Prompter) |
-| **Remotion Dirección Creativa** | IA & Motion | Python · Remotion Studio · AI Skills | [Cr1sDEV/Upgrade-remotion-skill](https://github.com/Cr1sDEV/Upgrade-remotion-skill) |
-| **Ticket Support** | Escritorio · SQL | Python · Flet · MySQL / MariaDB | [Cr1sDEV/Ticket_Support](https://github.com/Cr1sDEV/Ticket_Support) |
-| **Biblioteca Escolar** | Full-Stack Python | FastAPI · Flet · MySQL · REST API | [Cr1sDEV/Biblioteca-Flet](https://github.com/Cr1sDEV/Biblioteca-Flet) |
-
----
-
-### Stack principal
-
-`Python` · `FastAPI` · `JavaScript` · `Vite` · `Android` · `Supabase` · `Firebase` · `MySQL / MariaDB` · `Ollama / LLMs` · `ESP32 / LoRa` · `Docker`
-
-Explora la presentación completa, arquitectura detallada y CV imprimible en **[cr1sdev.github.io](https://cr1sdev.github.io/)**.
+Portafolio completo, arquitectura de cada sistema y CV imprimible en **[cr1sdev.github.io](https://cr1sdev.github.io/)**.
