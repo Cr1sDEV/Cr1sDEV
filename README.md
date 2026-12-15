@@ -1,23 +1,47 @@
 <p align="center">
   <a href="https://cr1sdev.github.io/">
-    <img src="assets/hero-split.gif" alt="Cristóbal Soto (@Cr1sDEV) — Portafolio interactivo" width="100%" />
+    <img src="assets/cr1sdev-ascii.gif" width="100%" alt="Cristóbal Soto · Cr1sDEV · Chile. Desarrollo full-stack, IA aplicada e IoT. Retrato animado en caracteres ASCII." />
   </a>
 </p>
 
-Desarrollo software de principio a fin: desde la experiencia visual de una app móvil hasta el backend, la base de datos y los sensores físicos que envían telemetría. Puedes ver la presentación completa y mi CV en **[cr1sdev.github.io](https://cr1sdev.github.io/)**.
+Soy **Cristóbal Soto**, técnico en Programación y estudiante de **Analista Programador en INACAP**. Desde Chile desarrollo aplicaciones web y móviles, agentes de IA y sistemas de monitoreo ambiental.
 
-### En qué estoy trabajando
+**[Portafolio](https://cr1sdev.github.io/)** &nbsp; · &nbsp; [CV en PDF](https://cr1sdev.github.io/output/pdf/CV-Cristobal-Soto.pdf) &nbsp; · &nbsp; [Contacto](https://cr1sdev.github.io/#contacto)
 
-- **[PlanifIA Seller](https://github.com/Cr1sDEV/PlanifIA_Seller)** y **[PlanifIA Estudio](https://github.com/Cr1sDEV/PlanifIA)** — Mi proyecto principal. Una app multiplataforma (**Android `v2.3.6` lista para Google Play Store**, Web y Escritorio) para transformar metas en hábitos y planes diarios con **Lumi**, respaldada por **Supabase** y un motor híbrido entre **Ollama** local (Qwen 3.8 27B) y **GPT-6 Luna** en la nube.
-- **[EcoRed](https://github.com/Cr1sDEV/ecored)** ([versión Docker](https://github.com/Cr1sDEV/ecored-docker)) — Monitoreo ambiental end-to-end: sensores de temperatura, humedad, gases (`MQ2`, `MQ135`, `MQ9`) y `UV` en **ESP32** vía **Heltec LoRa** hacia una API **FastAPI** con **MySQL** y panel web en español.
-- **[Gestor de Torneos](https://github.com/Cr1sDEV/Gestor-Torneos)** ([ver en vivo](https://cr1sdev.github.io/Gestor-Torneos/)) — Plataforma estática desplegada en GitHub Pages para administrar ocho disciplinas deportivas con roles de profesor y estudiante sobre **Firebase Authentication** y **Cloud Firestore**.
-- **[Prompter](https://github.com/Cr1sDEV/Prompter)** y **[Remotion Dirección Creativa](https://github.com/Cr1sDEV/Upgrade-remotion-skill)** — Herramientas y skills para flujos con agentes de IA enfocadas en calidad técnica, verificación de causa raíz y dirección audiovisual en Remotion.
-- **Sistemas de escritorio, APIs y arquitectura** — Gestión de incidencias en **[Ticket_Support](https://github.com/Cr1sDEV/Ticket_Support)**, catálogo relacional en **[gamevault](https://github.com/Cr1sDEV/gamevault)**, biblioteca full-stack en **[Biblioteca-Flet](https://github.com/Cr1sDEV/Biblioteca-Flet)** y diseño distribuido de alta disponibilidad en **[trabajo-](https://github.com/Cr1sDEV/trabajo-)**.
+## Proyectos destacados
 
-<p align="center">
-  <a href="https://cr1sdev.github.io/#proyectos">
-    <img src="assets/systems-strip.gif" alt="Arquitectura y proyectos principales de Cr1sDEV" width="100%" />
-  </a>
-</p>
-
-Portafolio completo, arquitectura de cada sistema y CV imprimible en **[cr1sdev.github.io](https://cr1sdev.github.io/)**.
+<table>
+  <tr>
+    <td align="center" width="17%">
+      <a href="https://planifia.cl/"><img src="assets/lumi.gif" width="100%" alt="Lumi, asistente de PlanifIA, saluda" /></a><br>
+      <strong>PlanifIA</strong>
+    </td>
+    <td>
+      <p>Convierte metas en tareas diarias con Lumi y sincroniza el progreso entre Android, web y escritorio.</p>
+      <p><code>JavaScript</code> <code>Supabase</code> <code>Ollama</code></p>
+      <a href="https://planifia.cl/">Web</a> &nbsp;·&nbsp; <a href="https://play.google.com/store/apps/details?id=cl.planifia.app&amp;hl=es_US">Google Play</a> &nbsp;·&nbsp; <a href="https://github.com/Cr1sDEV/PlanifIA_Seller">Código</a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="17%">
+      <a href="https://whatsapp-agent-olive-gamma.vercel.app/"><img src="assets/mostrador.gif" width="100%" alt="Robot de Mostrador junto al icono de WhatsApp" /></a><br>
+      <strong>Mostrador</strong>
+    </td>
+    <td>
+      <p>Responde por WhatsApp sobre precios, tallas y stock según el catálogo de cada tienda.</p>
+      <p><code>TypeScript</code> <code>Next.js</code> <code>WhatsApp Cloud API</code></p>
+      <a href="https://whatsapp-agent-olive-gamma.vercel.app/">Probar agente</a> &nbsp;·&nbsp; <a href="https://github.com/Cr1sDEV/Whatsapp_Agent">Código</a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="17%">
+      <a href="https://github.com/Cr1sDEV/ecored"><img src="assets/ecored.gif" width="100%" alt="Placa de EcoRed con señales de radio animadas" /></a><br>
+      <strong>EcoRed</strong>
+    </td>
+    <td>
+      <p>Muestra en un panel web las lecturas de temperatura, humedad, gases y radiación UV que recibe por LoRa.</p>
+      <p><code>ESP32</code> <code>LoRa</code> <code>FastAPI</code> <code>MySQL</code></p>
+      <a href="https://github.com/Cr1sDEV/ecored">Código</a> &nbsp;·&nbsp; <a href="https://github.com/Cr1sDEV/ecored-docker">Versión Docker</a>
+    </td>
+  </tr>
+</table>
