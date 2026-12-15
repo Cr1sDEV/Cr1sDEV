@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://cr1sdev.github.io/">
-    <img src="assets/cr1sdev-ascii-3d.gif" width="100%" alt="Cristóbal Soto · Cr1sDEV · Chile. Desarrollo full-stack, IA aplicada e IoT. Retrato en caracteres ASCII que gira en 3D." />
+    <img src="assets/cr1sdev-ascii-blink.gif" width="100%" alt="Cristóbal Soto · Cr1sDEV · Chile. Desarrollo full-stack, IA aplicada e IoT. Retrato ASCII formado por ceros y unos que parpadea y gira en 3D." />
   </a>
 </p>
 
